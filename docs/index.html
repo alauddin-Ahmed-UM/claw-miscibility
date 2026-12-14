@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Graph-Theoretic Test Rules Out Fixed-Threshold Single-Scalar Miscibility Descriptors: code and data</title>
+<meta name="description" content="Code and data for A Graph-Theoretic Test Rules Out Fixed-Threshold Single-Scalar Miscibility Descriptors. A certified claw in a recorded compatibility relation proves that no single-scalar, fixed-threshold rule reproduces it.">
+<meta name="author" content="Alauddin Ahmed">
+<link rel="canonical" href="https://alauddin-ahmed-um.github.io/claw-miscibility/">
+<style>
+:root {
+  --paper: #ffffff;
+  --ink: #000000;
+  --ink-2: #4a4a4a;
+  --rule: #cfcfcf;
+  --link: #1c3d8c;
+  --code: #f2f2f2;
+  --serif: Charter, "Bitstream Charter", "Sitka Text", Cambria, "Noto Serif", Georgia, serif;
+  --mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { font-size: 112.5%; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font: 400 1rem/1.62 var(--serif); font-kerning: normal; text-rendering: optimizeLegibility;
+}
+.wrap { max-width: 64rem; margin: 0 auto; padding: 0 1.5rem; }
+.skip { position: absolute; left: -999px; top: 0; padding: .5rem .75rem; background: var(--paper); }
+.skip:focus { left: 1rem; top: 1rem; z-index: 2; }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: .16em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+header.masthead { padding: 3.5rem 0 1.25rem; }
+h1 { font-size: 2.05rem; line-height: 1.16; font-weight: 700; letter-spacing: -.008em;
+     margin: 0 0 1rem; max-width: 30em; }
+.byline { margin: 0; color: var(--ink-2); }
+.byline a { color: inherit; }
+.links { margin: 1rem 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: .35rem 1.6rem; }
+.links li { margin: 0; }
+.links .pending { color: var(--ink-2); }
+figure.claws { margin: 2rem 0 0; padding: 1.75rem 0 1.5rem; border-top: 1.5px solid var(--ink);
+               border-bottom: 1px solid var(--rule); }
+.panels { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.panel { margin: 0; text-align: center; }
+.panel svg { width: 100%; max-width: 20rem; height: auto; display: block; margin: 0 auto; }
+.panel svg text { font-family: var(--serif); font-size: 15px; fill: var(--ink); }
+.panel svg .halo { paint-order: stroke; stroke: var(--paper); stroke-width: 5px; stroke-linejoin: round; }
+.panel p { margin: .25rem 0 0; font-size: .9rem; line-height: 1.4; }
+.panel p span { display: block; color: var(--ink-2); font-size: .82rem; }
+figure.claws figcaption { margin: 1.25rem auto 0; max-width: 40rem; font-size: .9rem; line-height: 1.5;
+                          color: var(--ink-2); }
+.cols { display: grid; grid-template-columns: minmax(0, 37rem) 15rem; gap: 2rem 4rem;
+        grid-template-areas: "main aside"; justify-content: space-between; }
+main { grid-area: main; }
+aside { grid-area: aside; padding-top: 2.4rem; }
+h2 { font-size: 1.32rem; line-height: 1.25; font-weight: 700; margin: 2.6rem 0 .7rem; }
+h3 { font-size: 1.05rem; font-weight: 700; margin: 1.8rem 0 .4rem; }
+p, ul, ol { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.3rem; }
+li { margin: 0 0 .35rem; }
+em.math, var { font-style: italic; }
+sub, sup { line-height: 0; }
+code { font: .84em/1 var(--mono); background: var(--code); padding: .08em .28em; border-radius: 2px; }
+.code { margin: 0 0 1rem; background: var(--code); border-radius: 2px; }
+.code-bar { display: none; justify-content: flex-end; padding: .45rem .45rem 0; }
+.js .code-bar { display: flex; }
+pre { margin: 0; background: var(--code); padding: .9rem 1rem; white-space: pre-wrap; overflow-wrap: anywhere;
+      font: .8rem/1.55 var(--mono); border-radius: 2px; }
+.js .code pre { padding-top: .35rem; }
+pre code { background: none; padding: 0; font-size: inherit; line-height: inherit; }
+button.copy { font: .78rem/1 var(--serif);
+              color: var(--ink); background: var(--paper); border: 1px solid var(--rule);
+              border-radius: 2px; padding: .35rem .55rem; cursor: pointer; }
+button.copy:hover { border-color: var(--ink); }
+.table { overflow-x: auto; margin: 0 0 1rem; }
+table { border-collapse: collapse; width: 100%; font-size: .9rem; line-height: 1.4;
+        border-top: 1.5px solid var(--ink); border-bottom: 1.5px solid var(--ink); }
+thead th { border-bottom: 1px solid var(--ink); }
+th, td { padding: .42rem .55rem; text-align: left; vertical-align: top; }
+th { font-weight: 700; }
+th:first-child, td:first-child { padding-left: 0; }
+th:last-child, td:last-child { padding-right: 0; }
+td.n, th.n { text-align: right; font-variant-numeric: lining-nums tabular-nums; }
+td.n { white-space: nowrap; }
+table.results td:first-child { min-width: 10.5rem; }
+.withheld { display: block; color: var(--ink-2); font-size: .82rem; }
+.note { font-size: .88rem; color: var(--ink-2); }
+dl.record { margin: 0; border-top: 1.5px solid var(--ink); font-size: .88rem; line-height: 1.45;
+            position: sticky; top: 1.5rem; }
+dl.record dt { color: var(--ink-2); margin: .85rem 0 .1rem; }
+dl.record dd { margin: 0; overflow-wrap: anywhere; }
+footer { margin-top: 3.5rem; padding: 1.25rem 0 3rem; border-top: 1px solid var(--rule);
+         font-size: .85rem; color: var(--ink-2); }
+footer p { margin: 0 0 .5rem; max-width: 42rem; }
+#status { position: absolute; left: -999px; }
+@media (max-width: 60rem) {
+  .cols { grid-template-columns: minmax(0, 1fr); grid-template-areas: "aside" "main"; }
+  dl.record { position: static; }
+  aside { padding-top: 1.5rem; }
+  dl.record { display: grid; grid-template-columns: max-content 1fr; gap: 0 1rem; }
+  dl.record dt { margin: .5rem 0 0; }
+  dl.record dd { margin: .5rem 0 0; }
+}
+@media (max-width: 40rem) {
+  html { font-size: 106.25%; }
+  header.masthead { padding-top: 2rem; }
+  h1 { font-size: 1.6rem; }
+  .panels { grid-template-columns: minmax(0, 1fr); gap: 1.75rem; }
+  .panel svg { max-width: 17rem; }
+  table.results td:first-child { min-width: 8rem; }
+  table { font-size: .84rem; }
+  dl.record { display: block; }
+}
+@media print {
+  html { font-size: 10.5pt; }
+  .skip, button.copy { display: none !important; }
+  .cols { display: block; }
+  a { color: var(--ink); }
+  figure.claws { break-inside: avoid; }
+}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareSourceCode",
+   "@id": "https://doi.org/10.5281/zenodo.25176609",
+   "name": "claw-miscibility",
+   "alternateName": "claw-miscibility: code and data for \"A Graph-Theoretic Test Rules Out Fixed-Threshold Single-Scalar Miscibility Descriptors\"",
+   "version": "2.0.0",
+   "description": "Code and open data for the article 'A Graph-Theoretic Test Rules Out Fixed-Threshold Single-Scalar Miscibility Descriptors'. Enumerates certified claws K1,3 in recorded compatibility relations; a certified claw proves that no rule |f(A) - f(B)| <= tau, with one value per component and one global threshold, reproduces the relation. verify.sh recomputes the article's census, witness and benchmark values from the data.",
+   "author": {
+    "@type": "Person",
+    "@id": "https://orcid.org/0000-0003-4238-1561",
+    "name": "Alauddin Ahmed",
+    "givenName": "Alauddin",
+    "familyName": "Ahmed",
+    "affiliation": {
+     "@type": "Organization",
+     "@id": "https://ror.org/00jmfr291",
+     "name": "University of Michigan"
+    }
+   },
+   "license": "https://spdx.org/licenses/MIT",
+   "codeRepository": "https://github.com/alauddin-Ahmed-UM/claw-miscibility",
+   "programmingLanguage": "Python",
+   "runtimePlatform": "Python 3.12",
+   "identifier": [
+    "https://doi.org/10.5281/zenodo.25176609"
+   ],
+   "url": "https://alauddin-ahmed-um.github.io/claw-miscibility/",
+   "keywords": [
+    "miscibility",
+    "compatibility",
+    "graph theory",
+    "unit interval graph",
+    "induced claw",
+    "solubility parameter",
+    "materials informatics",
+    "reproducibility"
+   ],
+   "funder": [
+    {
+     "@type": "Organization",
+     "name": "Electric Vehicle Center, University of Michigan"
+    },
+    {
+     "@type": "Organization",
+     "name": "State of Michigan"
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://ror.org/021nxhr62",
+     "name": "U.S. National Science Foundation"
+    }
+   ],
+   "funding": {
+    "@type": "Grant",
+    "identifier": "DMR-2309029",
+    "name": "University of Michigan Materials Research Science and Engineering Center (MRSEC)",
+    "funder": {
+     "@type": "Organization",
+     "@id": "https://ror.org/021nxhr62",
+     "name": "U.S. National Science Foundation"
+    }
+   },
+   "isBasedOn": {
+    "@id": "https://doi.org/10.5281/zenodo.25173998"
+   }
+  },
+  {
+   "@type": "Dataset",
+   "@id": "https://doi.org/10.5281/zenodo.25173998",
+   "name": "Compiled compatibility relations for binary alloys, molecular solvents and aqueous multiphase systems, with per-pair provenance",
+   "version": "1.0",
+   "description": "Pairwise compatibility relations compiled from published sources with a provenance record for every pair: 44 elements forming binary alloys (813 classified pairs), 37 molecular solvents (651 classified pairs) and 34 water-soluble polymers and surfactants forming aqueous multiphase systems (505 classified pairs).",
+   "creator": {
+    "@type": "Person",
+    "@id": "https://orcid.org/0000-0003-4238-1561",
+    "name": "Alauddin Ahmed",
+    "givenName": "Alauddin",
+    "familyName": "Ahmed",
+    "affiliation": {
+     "@type": "Organization",
+     "@id": "https://ror.org/00jmfr291",
+     "name": "University of Michigan"
+    }
+   },
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "isAccessibleForFree": true,
+   "identifier": "https://doi.org/10.5281/zenodo.25173998",
+   "url": "https://doi.org/10.5281/zenodo.25173998",
+   "keywords": [
+    "miscibility",
+    "compatibility",
+    "binary alloys",
+    "solvent miscibility",
+    "aqueous multiphase systems",
+    "graph theory",
+    "unit interval graph",
+    "induced claw",
+    "data provenance"
+   ],
+   "funder": [
+    {
+     "@type": "Organization",
+     "name": "Electric Vehicle Center, University of Michigan"
+    },
+    {
+     "@type": "Organization",
+     "name": "State of Michigan"
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://ror.org/021nxhr62",
+     "name": "U.S. National Science Foundation"
+    }
+   ],
+   "funding": {
+    "@type": "Grant",
+    "identifier": "DMR-2309029",
+    "name": "University of Michigan Materials Research Science and Engineering Center (MRSEC)",
+    "funder": {
+     "@type": "Organization",
+     "@id": "https://ror.org/021nxhr62",
+     "name": "U.S. National Science Foundation"
+    }
+   },
+   "isBasedOn": [
+    "https://doi.org/10.1038/s41598-017-09704-1",
+    "https://doi.org/10.1039/D5GC02901E",
+    "https://doi.org/10.1021/ja303183z"
+   ],
+   "variableMeasured": "Pairwise compatibility: compatible, incompatible or unclassified"
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+<header class="masthead">
+<h1>A Graph-Theoretic Test Rules Out Fixed-Threshold Single-Scalar Miscibility Descriptors</h1>
+<p class="byline">Alauddin Ahmed, Department of Mechanical Engineering, University of Michigan, Ann Arbor
+(<a href="https://orcid.org/0000-0003-4238-1561">ORCID 0000-0003-4238-1561</a>)</p>
+<ul class="links">
+<li class="pending">Article: submitted manuscript</li>
+<li><a href="https://doi.org/10.5281/zenodo.25176609">Software, version 2.0.0</a></li>
+<li><a href="https://doi.org/10.5281/zenodo.25173998">Dataset, version 1.0</a></li>
+<li><a href="https://github.com/alauddin-Ahmed-UM/claw-miscibility">Source code on GitHub</a></li>
+</ul>
+</header>
+
+<figure class="claws">
+<div class="panels">
+<div class="panel"><svg viewBox="0 0 320 262" role="img" aria-labelledby="claw1-t claw1-d" xmlns="http://www.w3.org/2000/svg"><title id="claw1-t">Certified claw in the binary alloys relation</title><desc id="claw1-d">Au is compatible with Ag, Cu and V, which are pairwise incompatible.</desc><line x1="160.0" y1="58.0" x2="89.0" y2="181.0" stroke="#000" stroke-width="1.4" stroke-dasharray="5 4"/><line x1="160.0" y1="58.0" x2="231.0" y2="181.0" stroke="#000" stroke-width="1.4" stroke-dasharray="5 4"/><line x1="89.0" y1="181.0" x2="231.0" y2="181.0" stroke="#000" stroke-width="1.4" stroke-dasharray="5 4"/><line x1="160.0" y1="140.0" x2="160.0" y2="58.0" stroke="#000" stroke-width="1.8"/><line x1="160.0" y1="140.0" x2="89.0" y2="181.0" stroke="#000" stroke-width="1.8"/><line x1="160.0" y1="140.0" x2="231.0" y2="181.0" stroke="#000" stroke-width="1.8"/><circle cx="160.0" cy="58.0" r="6.5" fill="#fff" stroke="#000" stroke-width="1.8"/><circle cx="89.0" cy="181.0" r="6.5" fill="#fff" stroke="#000" stroke-width="1.8"/><circle cx="231.0" cy="181.0" r="6.5" fill="#fff" stroke="#000" stroke-width="1.8"/><circle cx="160.0" cy="140.0" r="7.5" fill="#000"/><text class="halo" x="174.0" y="134.0" text-anchor="start">Au</text><text x="160.0" y="40.0" text-anchor="middle">Ag</text><text x="89.0" y="210.0" text-anchor="middle">Cu</text><text x="231.0" y="210.0" text-anchor="middle">V</text></svg><p>Binary alloys<span>Zhang et al., Sci. Rep. 2017</span></p></div>
+<div class="panel"><svg viewBox="0 0 320 262" role="img" aria-labelledby="claw2-t claw2-d" xmlns="http://www.w3.org/2000/svg"><title id="claw2-t">Certified claw in the aqueous multiphase systems relation</title><desc id="claw2-d">polyacrylamide is compatible with Ficoll, dextran and hydroxyethyl
+cellulose, which are pairwise incompatible.</desc><line x1="160.0" y1="58.0" x2="89.0" y2="181.0" stroke="#000" stroke-width="1.4" stroke-dasharray="5 4"/><line x1="160.0" y1="58.0" x2="231.0" y2="181.0" stroke="#000" stroke-width="1.4" stroke-dasharray="5 4"/><line x1="89.0" y1="181.0" x2="231.0" y2="181.0" stroke="#000" stroke-width="1.4" stroke-dasharray="5 4"/><line x1="160.0" y1="140.0" x2="160.0" y2="58.0" stroke="#000" stroke-width="1.8"/><line x1="160.0" y1="140.0" x2="89.0" y2="181.0" stroke="#000" stroke-width="1.8"/><line x1="160.0" y1="140.0" x2="231.0" y2="181.0" stroke="#000" stroke-width="1.8"/><circle cx="160.0" cy="58.0" r="6.5" fill="#fff" stroke="#000" stroke-width="1.8"/><circle cx="89.0" cy="181.0" r="6.5" fill="#fff" stroke="#000" stroke-width="1.8"/><circle cx="231.0" cy="181.0" r="6.5" fill="#fff" stroke="#000" stroke-width="1.8"/><circle cx="160.0" cy="140.0" r="7.5" fill="#000"/><text class="halo" x="174.0" y="134.0" text-anchor="start">polyacrylamide</text><text x="160.0" y="40.0" text-anchor="middle">Ficoll</text><text x="89.0" y="210.0" text-anchor="middle">dextran</text><text x="231.0" y="210.0" text-anchor="middle"><tspan x="231.0" dy="0">hydroxyethyl</tspan><tspan x="231.0" dy="18">cellulose</tspan></text></svg><p>Aqueous multiphase systems<span>Mace et al., J. Am. Chem. Soc. 2012</span></p></div>
+<div class="panel"><svg viewBox="0 0 320 262" role="img" aria-labelledby="claw3-t claw3-d" xmlns="http://www.w3.org/2000/svg"><title id="claw3-t">Certified claw in the molecular solvents relation</title><desc id="claw3-d">isopropanol is compatible with glycerol, n-hexane and propylene
+carbonate, which are pairwise incompatible.</desc><line x1="160.0" y1="58.0" x2="89.0" y2="181.0" stroke="#000" stroke-width="1.4" stroke-dasharray="5 4"/><line x1="160.0" y1="58.0" x2="231.0" y2="181.0" stroke="#000" stroke-width="1.4" stroke-dasharray="5 4"/><line x1="89.0" y1="181.0" x2="231.0" y2="181.0" stroke="#000" stroke-width="1.4" stroke-dasharray="5 4"/><line x1="160.0" y1="140.0" x2="160.0" y2="58.0" stroke="#000" stroke-width="1.8"/><line x1="160.0" y1="140.0" x2="89.0" y2="181.0" stroke="#000" stroke-width="1.8"/><line x1="160.0" y1="140.0" x2="231.0" y2="181.0" stroke="#000" stroke-width="1.8"/><circle cx="160.0" cy="58.0" r="6.5" fill="#fff" stroke="#000" stroke-width="1.8"/><circle cx="89.0" cy="181.0" r="6.5" fill="#fff" stroke="#000" stroke-width="1.8"/><circle cx="231.0" cy="181.0" r="6.5" fill="#fff" stroke="#000" stroke-width="1.8"/><circle cx="160.0" cy="140.0" r="7.5" fill="#000"/><text class="halo" x="174.0" y="134.0" text-anchor="start">isopropanol</text><text x="160.0" y="40.0" text-anchor="middle">glycerol</text><text x="89.0" y="210.0" text-anchor="middle">n-hexane</text><text x="231.0" y="210.0" text-anchor="middle"><tspan x="231.0" dy="0">propylene</tspan><tspan x="231.0" dy="18">carbonate</tspan></text></svg><p>Molecular solvents<span>Clavilier, Foy and Byrne, Green Chem. 2025</span></p></div>
+</div>
+<figcaption>Certified claws in three recorded relations. Each hub (filled) is compatible with three components that are pairwise incompatible, and all six pairs are classified in the source. Solid lines join compatible pairs; dashed lines join incompatible pairs. No assignment of one number per component, with one threshold, reproduces any of the three relations.</figcaption>
+</figure>
+
+<div class="cols">
+<main id="main">
+<h2 id="test">The test</h2>
+<p>Many compatibility rules assign each component a single number <em>f</em> and call two components compatible when |<em>f</em>(A) − <em>f</em>(B)| ≤ τ for one global threshold τ. Every rule of this form generates a unit interval graph, and unit interval graphs contain no induced claw <em>K</em><sub>1,3</sub> (Roberts, 1969). A certified claw is a component compatible with three components that are pairwise incompatible, with all six pairs classified. One certified claw in a recorded relation proves that no rule of this form reproduces the relation, for any choice of <em>f</em> or τ. The test is one-directional: a relation without a claw may still have no such representation.</p>
+<p>The argument fits on a number line. Place the hub at <em>h</em>. Each of the three leaves lies within τ of <em>h</em>, on one side or the other, so two of them share a side and lie within τ of each other. The rule would then call those two compatible, but they are recorded as incompatible.</p>
+
+<h2 id="results">Results</h2>
+<p>For the three open relations, <code>verify.sh</code> recomputes this census from the deposited data; the polymer and ionic-liquid values are those reported in the article. Raw claw counts are not a ranking across relations: triangle density in the incompatibility graph <em>I</em> spans seven orders of magnitude across them (2.0 × 10<sup>−2</sup> to 1.8 × 10<sup>−9</sup>).</p>
+<div class="table"><table class="results">
+<thead><tr><th>Relation</th><th class="n">Components</th><th class="n">Triangles in <em>I</em></th><th class="n">Certified claws</th><th class="n">Claws per triangle</th><th class="n">Largest certified star</th></tr></thead>
+<tbody>
+<tr><td>Binary alloys, grounded tier</td><td class="n">44</td><td class="n">195</td><td class="n">2,305</td><td class="n">11.8</td><td class="n"><em>K</em><sub>1,4</sub></td></tr>
+<tr><td>Aqueous multiphase systems</td><td class="n">34</td><td class="n">122</td><td class="n">1,013</td><td class="n">8.3</td><td class="n"><em>K</em><sub>1,6</sub></td></tr>
+<tr><td>Molecular solvents</td><td class="n">37</td><td class="n">8</td><td class="n">55</td><td class="n">6.9</td><td class="n"><em>K</em><sub>1,3</sub></td></tr>
+<tr><td>Polymer blends, corpus<span class="withheld">tables not distributed</span></td><td class="n">174</td><td class="n">10</td><td class="n">0</td><td class="n">n/a</td><td class="n">n/a</td></tr>
+<tr><td>Ionic liquids, negative control<span class="withheld">tables not distributed</span></td><td class="n">1,871</td><td class="n">2</td><td class="n">0</td><td class="n">n/a</td><td class="n">n/a</td></tr>
+</tbody></table></div>
+<p class="note">Alloys: the grounded provenance tier (744 of 813 classified pairs). Aqueous systems: gel or precipitate outcomes treated as unclassified; treating them as compatible or as incompatible gives 1,484 and 1,797 certified claws. Polymer blends: none of the 10 incompatibility triangles has a component with all three pairs to the triangle classified, so the corpus grounds no claw and supports no impossibility claim. Ionic liquids: the two triangles make the relation non-bipartite, so the zero is established by direct enumeration.</p>
+<p>Predictive accuracy does not establish representability. In the solvent relation, the unfitted Hildebrand distance ranks the 59 immiscible pairs among the 651 classified pairs with AUC 0.937 and average precision 0.650 (prevalence 0.091), yet the relation's 55 certified claws exclude every fixed-threshold rule built on that parameter or on any other single value per component.</p>
+
+<h2 id="data">Data</h2>
+<p>Each open relation is given as a pairwise matrix, a node table and a per-pair provenance list; the solvent relation adds the property values used in the descriptor benchmark, each with its source, conditions and verification status. The 17 files of the three relations are also archived as a separate dataset record, with a Data Package descriptor.</p>
+<div class="table"><table>
+<thead><tr><th>Relation</th><th class="n">Classified pairs</th><th>Source</th><th>Upstream terms</th></tr></thead>
+<tbody>
+<tr><td>Binary alloys</td><td class="n">813</td><td>Zhang et al., Sci. Rep. 7, 9577 (2017), <a href="https://doi.org/10.1038/s41598-017-09704-1">doi:10.1038/s41598-017-09704-1</a></td><td>CC BY 4.0</td></tr>
+<tr><td>Molecular solvents</td><td class="n">651</td><td>Clavilier, Foy and Byrne, Green Chem. 27, 12151-12159 (2025), <a href="https://doi.org/10.1039/D5GC02901E">doi:10.1039/D5GC02901E</a></td><td>CC BY 3.0 Unported</td></tr>
+<tr><td>Aqueous multiphase systems</td><td class="n">505</td><td>Mace et al., J. Am. Chem. Soc. 134, 9094-9097 (2012), <a href="https://doi.org/10.1021/ja303183z">doi:10.1021/ja303183z</a></td><td>Copyrighted article; factual labels only, with citation</td></tr>
+</tbody></table></div>
+<p>The polymer-blend relation (derived from a corpus under CC BY-NC-ND 4.0; Liang et al., Cell Rep. Phys. Sci. 3, 100931, 2022) and the ionic-liquid relation (derived from NIST Standard Reference Database 147, ILThermo) are not distributed. The ionic-liquid relation can be rebuilt from ILThermo with <code>code/ilthermo_claw_pipeline.py --extract</code>.</p>
+<p>The alloy relation includes computed evidence: its grounded tier admits accepted high-throughput first-principles evidence alongside assessed phase diagrams and calorimetry, and every pair carries a provenance tier so that any use can be restricted to one tier. Unclassified pairs are recorded as unclassified and are never imputed.</p>
+
+<h2 id="reproduce">Reproduce the reported values</h2>
+<div class="code"><div class="code-bar"><button type="button" class="copy" data-target="cmds" data-label="Copy commands">Copy commands</button></div><pre id="cmds"><code>git clone https://github.com/alauddin-Ahmed-UM/claw-miscibility.git
+cd claw-miscibility
+python3 -m pip install -r requirements.txt
+bash verify.sh
+bash verify.sh --full</code></pre></div>
+<p><code>verify.sh</code> should report 20 PASS, 0 FAIL, 2 SKIP; with <code>--full</code>, which also regenerates the null-model, hub-coverage and bipartiteness tables and Figures 1–3 in a few minutes, 22 PASS, 0 FAIL, 2 SKIP. The two skipped checks need the withheld polymer and ionic-liquid tables. No check needs network access.</p>
+<p>The claw and triangle enumerations use the Python standard library only. The benchmark values reproduce under the versions pinned in <code>requirements.txt</code>: Python 3.12.3, NumPy 2.0.2, pandas 2.3.3, scikit-learn 1.6.1, SciPy 1.15.3, Matplotlib 3.10.8 and openpyxl 3.1.5.</p>
+
+<h2 id="scope">Scope</h2>
+<ul><li>The test excludes every rule built on one value per component and one global threshold, however the value is obtained (tabulated, fitted or learned).</li><li>It does not exclude multidimensional embeddings, pair-specific interaction parameters (a general Flory–Huggins χ<sub>ij</sub> is pair-specific), pair-specific thresholds, or predictors that do not reduce to a distance comparison.</li><li>Each relation is a snapshot at stated conditions; miscibility depends on temperature, composition and molecular weight.</li><li>The ionic-liquid result is a null for the recorded relation, not a statement about ionic-liquid chemistry in general.</li></ul>
+
+<h2 id="cite">How to cite</h2>
+<p>Please cite the submitted manuscript (A. Ahmed, <em>A Graph-Theoretic Test Rules Out Fixed-Threshold Single-Scalar Miscibility Descriptors</em>), the version of the software you used, and the primary source of each relation you use.</p>
+<h3>Software</h3>
+<p>Ahmed, A. (2026). claw-miscibility: code and data for &quot;A Graph-Theoretic Test Rules Out Fixed-Threshold Single-Scalar Miscibility Descriptors&quot; (Version 2.0.0) [Software]. Zenodo. <a href="https://doi.org/10.5281/zenodo.25176609">https://doi.org/10.5281/zenodo.25176609</a></p>
+<div class="code"><div class="code-bar"><button type="button" class="copy" data-target="bib-sw" data-label="Copy BibTeX">Copy BibTeX</button></div><pre id="bib-sw"><code>@software{ahmed_claw_miscibility_2026,
+  author    = {Ahmed, Alauddin},
+  title     = {claw-miscibility: code and data for &quot;A Graph-Theoretic Test Rules Out Fixed-Threshold Single-Scalar Miscibility Descriptors&quot;},
+  version   = {2.0.0},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25176609},
+  url       = {https://doi.org/10.5281/zenodo.25176609}
+}</code></pre></div>
+<h3>Dataset</h3>
+<p>Ahmed, A. (2026). Compiled compatibility relations for binary alloys, molecular solvents and aqueous multiphase systems, with per-pair provenance (Version 1.0) [Data set]. Zenodo. <a href="https://doi.org/10.5281/zenodo.25173998">https://doi.org/10.5281/zenodo.25173998</a></p>
+<div class="code"><div class="code-bar"><button type="button" class="copy" data-target="bib-ds" data-label="Copy BibTeX">Copy BibTeX</button></div><pre id="bib-ds"><code>@dataset{ahmed_compatibility_relations_2026,
+  author    = {Ahmed, Alauddin},
+  title     = {Compiled compatibility relations for binary alloys, molecular solvents and aqueous multiphase systems, with per-pair provenance},
+  version   = {1.0},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25173998},
+  url       = {https://doi.org/10.5281/zenodo.25173998}
+}</code></pre></div>
+<h3>Primary sources</h3>
+<ul>
+<li>Zhang, R. F.; Kong, X. F.; Wang, H. T.; Zhang, S. H.; Legut, D.; Sheng, S. H.; Srinivasan, S.; Rajan, K.; Germann, T. C. An informatics guided classification of miscible and immiscible binary alloy systems. Sci. Rep. 2017, 7, 9577. <a href="https://doi.org/10.1038/s41598-017-09704-1">doi:10.1038/s41598-017-09704-1</a></li><li>Clavilier, O.; Foy, D.; Byrne, F. The solvent miscibility table updated: miscibility and potential applications of green solvents. Green Chem. 2025, 27, 12151-12159. <a href="https://doi.org/10.1039/D5GC02901E">doi:10.1039/D5GC02901E</a></li><li>Mace, C. R.; Akbulut, O.; Kumar, A. A.; Shapiro, N. D.; Derda, R.; Patton, M. R.; Whitesides, G. M. Aqueous multiphase systems of polymers and surfactants provide self-assembling step-gradients in density. J. Am. Chem. Soc. 2012, 134, 9094-9097. <a href="https://doi.org/10.1021/ja303183z">doi:10.1021/ja303183z</a></li>
+<li>Roberts, F. S. Indifference graphs. In Proof Techniques in Graph Theory (Harary, F., Ed.); Academic Press: New York, 1969; pp 139-146.</li>
+</ul>
+
+</main>
+
+<aside aria-label="Record">
+<dl class="record">
+<dt>Software, this version</dt><dd><a href="https://doi.org/10.5281/zenodo.25176609">10.5281/zenodo.25176609</a></dd>
+<dt>Dataset</dt><dd><a href="https://doi.org/10.5281/zenodo.25173998">10.5281/zenodo.25173998</a></dd>
+<dt>Source code</dt><dd><a href="https://github.com/alauddin-Ahmed-UM/claw-miscibility">github.com/alauddin-Ahmed-UM/claw-miscibility</a></dd>
+<dt>Licences</dt><dd>Code: MIT. Data: CC BY 4.0, subject to upstream terms.</dd>
+<dt>Requirements</dt><dd>Python 3.12; pinned packages in <code>requirements.txt</code></dd>
+<dt>Contact</dt><dd><a href="mailto:alauddin@umich.edu">alauddin@umich.edu</a></dd>
+</dl>
+</aside>
+</div>
+
+<footer>
+<p>Code: MIT licence. Data: CC BY 4.0, subject to the upstream terms in <code>LICENSE-DATA</code>; a downstream licence cannot override upstream terms.</p>
+<p>This work was supported by the Electric Vehicle Center at the University of Michigan and the State of Michigan, and in part by the National Science Foundation through the University of Michigan Materials Research Science and Engineering Center (MRSEC) under Award No. DMR-2309029. The author declares no competing interest.</p>
+<p>Please report problems through the <a href="https://github.com/alauddin-Ahmed-UM/claw-miscibility/issues">issue tracker</a>.</p>
+</footer>
+</div>
+<p id="status" aria-live="polite"></p>
+<script>
+document.documentElement.classList.add('js');
+document.addEventListener('click', function (e) {
+  var b = e.target.closest('button.copy');
+  if (!b) return;
+  var pre = document.getElementById(b.getAttribute('data-target'));
+  var text = pre.innerText.replace(/\s+$/, '') + '\n';
+  var status = document.getElementById('status');
+  function done(ok) {
+    b.textContent = ok ? 'Copied' : 'Select and copy';
+    status.textContent = ok ? 'Copied to the clipboard' : 'Copying is not available here; select the text instead';
+    setTimeout(function () { b.textContent = b.getAttribute('data-label'); }, 2000);
+  }
+  if (navigator.clipboard && window.isSecureContext) {
+    navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(false); });
+  } else { done(false); }
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found: claw-miscibility</title>
+<style>
+:root {
+  --paper: #ffffff;
+  --ink: #000000;
+  --ink-2: #4a4a4a;
+  --rule: #cfcfcf;
+  --link: #1c3d8c;
+  --code: #f2f2f2;
+  --serif: Charter, "Bitstream Charter", "Sitka Text", Cambria, "Noto Serif", Georgia, serif;
+  --mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { font-size: 112.5%; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font: 400 1rem/1.62 var(--serif); font-kerning: normal; text-rendering: optimizeLegibility;
+}
+.wrap { max-width: 64rem; margin: 0 auto; padding: 0 1.5rem; }
+.skip { position: absolute; left: -999px; top: 0; padding: .5rem .75rem; background: var(--paper); }
+.skip:focus { left: 1rem; top: 1rem; z-index: 2; }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: .16em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+header.masthead { padding: 3.5rem 0 1.25rem; }
+h1 { font-size: 2.05rem; line-height: 1.16; font-weight: 700; letter-spacing: -.008em;
+     margin: 0 0 1rem; max-width: 30em; }
+.byline { margin: 0; color: var(--ink-2); }
+.byline a { color: inherit; }
+.links { margin: 1rem 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: .35rem 1.6rem; }
+.links li { margin: 0; }
+.links .pending { color: var(--ink-2); }
+figure.claws { margin: 2rem 0 0; padding: 1.75rem 0 1.5rem; border-top: 1.5px solid var(--ink);
+               border-bottom: 1px solid var(--rule); }
+.panels { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.panel { margin: 0; text-align: center; }
+.panel svg { width: 100%; max-width: 20rem; height: auto; display: block; margin: 0 auto; }
+.panel svg text { font-family: var(--serif); font-size: 15px; fill: var(--ink); }
+.panel svg .halo { paint-order: stroke; stroke: var(--paper); stroke-width: 5px; stroke-linejoin: round; }
+.panel p { margin: .25rem 0 0; font-size: .9rem; line-height: 1.4; }
+.panel p span { display: block; color: var(--ink-2); font-size: .82rem; }
+figure.claws figcaption { margin: 1.25rem auto 0; max-width: 40rem; font-size: .9rem; line-height: 1.5;
+                          color: var(--ink-2); }
+.cols { display: grid; grid-template-columns: minmax(0, 37rem) 15rem; gap: 2rem 4rem;
+        grid-template-areas: "main aside"; justify-content: space-between; }
+main { grid-area: main; }
+aside { grid-area: aside; padding-top: 2.4rem; }
+h2 { font-size: 1.32rem; line-height: 1.25; font-weight: 700; margin: 2.6rem 0 .7rem; }
+h3 { font-size: 1.05rem; font-weight: 700; margin: 1.8rem 0 .4rem; }
+p, ul, ol { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.3rem; }
+li { margin: 0 0 .35rem; }
+em.math, var { font-style: italic; }
+sub, sup { line-height: 0; }
+code { font: .84em/1 var(--mono); background: var(--code); padding: .08em .28em; border-radius: 2px; }
+.code { margin: 0 0 1rem; background: var(--code); border-radius: 2px; }
+.code-bar { display: none; justify-content: flex-end; padding: .45rem .45rem 0; }
+.js .code-bar { display: flex; }
+pre { margin: 0; background: var(--code); padding: .9rem 1rem; white-space: pre-wrap; overflow-wrap: anywhere;
+      font: .8rem/1.55 var(--mono); border-radius: 2px; }
+.js .code pre { padding-top: .35rem; }
+pre code { background: none; padding: 0; font-size: inherit; line-height: inherit; }
+button.copy { font: .78rem/1 var(--serif);
+              color: var(--ink); background: var(--paper); border: 1px solid var(--rule);
+              border-radius: 2px; padding: .35rem .55rem; cursor: pointer; }
+button.copy:hover { border-color: var(--ink); }
+.table { overflow-x: auto; margin: 0 0 1rem; }
+table { border-collapse: collapse; width: 100%; font-size: .9rem; line-height: 1.4;
+        border-top: 1.5px solid var(--ink); border-bottom: 1.5px solid var(--ink); }
+thead th { border-bottom: 1px solid var(--ink); }
+th, td { padding: .42rem .55rem; text-align: left; vertical-align: top; }
+th { font-weight: 700; }
+th:first-child, td:first-child { padding-left: 0; }
+th:last-child, td:last-child { padding-right: 0; }
+td.n, th.n { text-align: right; font-variant-numeric: lining-nums tabular-nums; }
+td.n { white-space: nowrap; }
+table.results td:first-child { min-width: 10.5rem; }
+.withheld { display: block; color: var(--ink-2); font-size: .82rem; }
+.note { font-size: .88rem; color: var(--ink-2); }
+dl.record { margin: 0; border-top: 1.5px solid var(--ink); font-size: .88rem; line-height: 1.45;
+            position: sticky; top: 1.5rem; }
+dl.record dt { color: var(--ink-2); margin: .85rem 0 .1rem; }
+dl.record dd { margin: 0; overflow-wrap: anywhere; }
+footer { margin-top: 3.5rem; padding: 1.25rem 0 3rem; border-top: 1px solid var(--rule);
+         font-size: .85rem; color: var(--ink-2); }
+footer p { margin: 0 0 .5rem; max-width: 42rem; }
+#status { position: absolute; left: -999px; }
+@media (max-width: 60rem) {
+  .cols { grid-template-columns: minmax(0, 1fr); grid-template-areas: "aside" "main"; }
+  dl.record { position: static; }
+  aside { padding-top: 1.5rem; }
+  dl.record { display: grid; grid-template-columns: max-content 1fr; gap: 0 1rem; }
+  dl.record dt { margin: .5rem 0 0; }
+  dl.record dd { margin: .5rem 0 0; }
+}
+@media (max-width: 40rem) {
+  html { font-size: 106.25%; }
+  header.masthead { padding-top: 2rem; }
+  h1 { font-size: 1.6rem; }
+  .panels { grid-template-columns: minmax(0, 1fr); gap: 1.75rem; }
+  .panel svg { max-width: 17rem; }
+  table.results td:first-child { min-width: 8rem; }
+  table { font-size: .84rem; }
+  dl.record { display: block; }
+}
+@media print {
+  html { font-size: 10.5pt; }
+  .skip, button.copy { display: none !important; }
+  .cols { display: block; }
+  a { color: var(--ink); }
+  figure.claws { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="masthead">
+<h1>Page not found</h1>
+<p>This site has one page. Go to the <a href="https://alauddin-ahmed-um.github.io/claw-miscibility/">claw-miscibility project page</a>, or to the <a href="https://github.com/alauddin-Ahmed-UM/claw-miscibility">source code on GitHub</a>.</p>
+</header>
+</div>
+</body>
+</html>
