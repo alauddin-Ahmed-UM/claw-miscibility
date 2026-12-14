@@ -1,0 +1,38 @@
+solvent,chemical_class,class_index,assignment_basis,requires_permittivity
+Acetic acid,"protic (water, alcohols, polyols, acids)",0,"functional group of the solvent, fixed before any holdout performance was evaluated",no
+Ethanol,"protic (water, alcohols, polyols, acids)",0,"functional group of the solvent, fixed before any holdout performance was evaluated",no
+Formic acid,"protic (water, alcohols, polyols, acids)",0,"functional group of the solvent, fixed before any holdout performance was evaluated",no
+Glycerol,"protic (water, alcohols, polyols, acids)",0,"functional group of the solvent, fixed before any holdout performance was evaluated",no
+Isopropanol,"protic (water, alcohols, polyols, acids)",0,"functional group of the solvent, fixed before any holdout performance was evaluated",no
+Methanol,"protic (water, alcohols, polyols, acids)",0,"functional group of the solvent, fixed before any holdout performance was evaluated",no
+Water,"protic (water, alcohols, polyols, acids)",0,"functional group of the solvent, fixed before any holdout performance was evaluated",no
+n-Butanol,"protic (water, alcohols, polyols, acids)",0,"functional group of the solvent, fixed before any holdout performance was evaluated",no
+t-Butanol,"protic (water, alcohols, polyols, acids)",0,"functional group of the solvent, fixed before any holdout performance was evaluated",no
+DMC,esters / carbonates / lactones,1,"functional group of the solvent, fixed before any holdout performance was evaluated",no
+Diethyl succinate,esters / carbonates / lactones,1,"functional group of the solvent, fixed before any holdout performance was evaluated",no
+Ethyl acetate,esters / carbonates / lactones,1,"functional group of the solvent, fixed before any holdout performance was evaluated",no
+Ethyl lactate,esters / carbonates / lactones,1,"functional group of the solvent, fixed before any holdout performance was evaluated",no
+GVL,esters / carbonates / lactones,1,"functional group of the solvent, fixed before any holdout performance was evaluated",no
+Propylene carbonate,esters / carbonates / lactones,1,"functional group of the solvent, fixed before any holdout performance was evaluated",no
+n-Butyl acetate,esters / carbonates / lactones,1,"functional group of the solvent, fixed before any holdout performance was evaluated",no
+"1,4-Dioxane","ethers (incl. cyclic, furanic)",2,"functional group of the solvent, fixed before any holdout performance was evaluated",no
+"2,5-Dimethylfuran","ethers (incl. cyclic, furanic)",2,"functional group of the solvent, fixed before any holdout performance was evaluated",no
+2-MeTHF,"ethers (incl. cyclic, furanic)",2,"functional group of the solvent, fixed before any holdout performance was evaluated",no
+Anisole,"ethers (incl. cyclic, furanic)",2,"functional group of the solvent, fixed before any holdout performance was evaluated",no
+Diethyl ether,"ethers (incl. cyclic, furanic)",2,"functional group of the solvent, fixed before any holdout performance was evaluated",no
+THF,"ethers (incl. cyclic, furanic)",2,"functional group of the solvent, fixed before any holdout performance was evaluated",no
+TMO,"ethers (incl. cyclic, furanic)",2,"functional group of the solvent, fixed before any holdout performance was evaluated",no
+Acetone,ketones,3,"functional group of the solvent, fixed before any holdout performance was evaluated",no
+Cyclohexanone,ketones,3,"functional group of the solvent, fixed before any holdout performance was evaluated",no
+Cyrene,ketones,3,"functional group of the solvent, fixed before any holdout performance was evaluated",no
+MEK,ketones,3,"functional group of the solvent, fixed before any holdout performance was evaluated",no
+MIBK,ketones,3,"functional group of the solvent, fixed before any holdout performance was evaluated",no
+Acetonitrile,"dipolar aprotic (S, N)",4,"functional group of the solvent, fixed before any holdout performance was evaluated",no
+DMSO,"dipolar aprotic (S, N)",4,"functional group of the solvent, fixed before any holdout performance was evaluated",no
+NMP,"dipolar aprotic (S, N)",4,"functional group of the solvent, fixed before any holdout performance was evaluated",no
+Chloroform,halogenated,5,"functional group of the solvent, fixed before any holdout performance was evaluated",no
+DCM,halogenated,5,"functional group of the solvent, fixed before any holdout performance was evaluated",no
+Hexane,hydrocarbons / aromatics,6,"functional group of the solvent, fixed before any holdout performance was evaluated",no
+Isooctane,hydrocarbons / aromatics,6,"functional group of the solvent, fixed before any holdout performance was evaluated",no
+Toluene,hydrocarbons / aromatics,6,"functional group of the solvent, fixed before any holdout performance was evaluated",no
+p-Cymene,hydrocarbons / aromatics,6,"functional group of the solvent, fixed before any holdout performance was evaluated",no

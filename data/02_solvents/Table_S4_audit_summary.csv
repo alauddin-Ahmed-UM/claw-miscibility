@@ -1,0 +1,36 @@
+#,Solvent_A,Solvent_B,Initial_state,Corrected_state,Source_code
+1,Glycerol,n-Butanol,miscible,immiscible,I
+2,Glycerol,GVL,miscible,immiscible,I
+3,Glycerol,Acetone,miscible,immiscible,I
+4,Glycerol,Cyrene,miscible,immiscible,I
+5,Glycerol,Acetonitrile,miscible,immiscible,I
+6,Glycerol,Isooctane,undetermined,immiscible,I
+7,Methanol,Hexane,miscible,immiscible,I
+8,n-Butanol,Formic acid,undetermined,miscible,M
+9,Formic acid,Acetic Acid,undetermined,miscible,M
+10,Formic acid,DMSO,miscible,undetermined,R
+11,Formic acid,THF,miscible,undetermined,R
+12,Formic acid,DCM,immiscible,miscible,M
+13,Formic acid,Diethyl Succinate,immiscible,miscible,M
+14,Formic acid,Anisole,immiscible,miscible,M
+15,Formic acid,n-Butyl Acetate,immiscible,miscible,M
+16,Formic acid,Cyclohexanone,immiscible,miscible,M
+17,Formic acid,Chloroform,immiscible,miscible,M
+18,Formic acid,Propylene Carbonate,immiscible,miscible,M
+19,Formic acid,"2,5-Dimethylfuran",immiscible,undetermined,R
+20,Formic acid,MIBK,immiscible,miscible,M
+21,Formic acid,2-MeTHF,immiscible,undetermined,R
+22,Formic acid,Diethyl Ether,undetermined,miscible,M
+23,Formic acid,TMO,immiscible,miscible,M
+24,Acetic Acid,Hexane,miscible,immiscible,I
+25,Ethyl Lactate,Isooctane,immiscible,miscible,M
+26,DMSO,DMC,undetermined,miscible,M
+27,DMSO,p-Cymene,immiscible,undetermined,P-H
+28,DMSO,Toluene,immiscible,miscible,M
+29,DMC,Propylene Carbonate,immiscible,miscible,M
+30,GVL,Hexane,immiscible,miscible,M
+31,THF,Diethyl Ether,undetermined,miscible,M
+32,Acetonitrile,Hexane,miscible,immiscible,I
+33,Acetonitrile,Isooctane,miscible,immiscible,I
+34,Propylene Carbonate,Diethyl Ether,immiscible,miscible,M
+35,Propylene Carbonate,Toluene,immiscible,miscible,M

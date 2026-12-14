@@ -1,0 +1,27 @@
+Data licence
+
+The files under data/ in this release are licensed under the Creative Commons Attribution 4.0
+International licence (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/, subject to the
+upstream terms below. To attribute, cite the dataset (DOI in CITATION.cff) and the primary source
+of each relation you use (README.md).
+
+Upstream terms
+- Binary alloys (data/01_alloys/): derived from Zhang et al., Sci. Rep. 7, 9577 (2017),
+  published under CC BY 4.0.
+- Molecular solvents (data/02_solvents/): miscibility labels derived from Clavilier, Foy and
+  Byrne, Green Chem. 27, 12151-12159 (2025), published under CC BY 3.0 Unported. Property values
+  carry per-value citations to their primary sources in property_provenance.csv. The
+  source's Table 2 image and workbook are not included.
+- Aqueous multiphase systems (data/04_aqueous_multiphase/): factual phase-behaviour labels
+  extracted, with citation, from Mace et al., J. Am. Chem. Soc. 134, 9094-9097 (2012), a
+  copyrighted article. No article text or figures are included.
+
+Not included in this release
+- Polymer blends: derived from a corpus published under CC BY-NC-ND 4.0 (Liang et al., Cell Rep.
+  Phys. Sci. 3, 100931 (2022)).
+- Ionic liquids: derived from NIST Standard Reference Database 147 (ILThermo), copyright U.S.
+  Secretary of Commerce on behalf of the United States. The relation can be rebuilt from ILThermo
+  with code/ilthermo_claw_pipeline.py --extract.
+
+A downstream licence cannot override upstream terms. Factual data may not be protected by
+copyright in every jurisdiction; this licence applies to the extent that such rights exist.

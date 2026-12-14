@@ -1,0 +1,6 @@
+relation,observed_claws,null_claws_mean,null_claws_p2.5,null_claws_p97.5,observed_triangles,null_triangles_mean,null_triangles_p2.5,null_triangles_p97.5,observed_claws_per_triangle,null_cpt_mean,null_cpt_p2.5,null_cpt_p97.5,null_samples_claws_ge_observed,null_samples_triangles_le_observed,samples,burn_in_proposals_per_edge,thin_proposals_per_edge,proposals_accepted,triangle_autocorrelation_lag1,distinct_sampled_graphs,null_triangles_mean_mcse
+Binary alloys (grounded tier),2305,2198.88,1908,2519,195,370.71,343,398,11.82,5.93,5.45,6.43,466,0,2000,100000,200,0.1691,0.012,2000,0.31
+Molecular solvents,55,273.77,210,335,8,30.83,26,35,6.88,8.86,7.72,10.05,2000,0,2000,100000,200,0.1422,0.018,2000,0.05
+Aqueous multiphase,1013,840.38,692,1011,122,116.48,104,129,8.3,7.2,6.5,7.98,48,1660,2000,100000,200,0.1878,-0.009,2000,0.18
+Polymer blends (corpus),0,0.0,0,0,10,7.65,6,10,0.0,0.0,0.0,0.0,2000,2000,2000,100000,1000,0.0006,0.029,30,0.02
+Ionic liquids,0,10.76,1,26,2,24.22,10,39,0.0,0.43,0.04,1.0,300,0,300,100000,2000,0.0247,0.055,300,0.47

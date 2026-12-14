@@ -1,0 +1,6 @@
+relation,triangles,completable_triangles,percent_completable,mean_candidate_hubs_per_triangle,claws_per_recorded_triangle,claws_per_completable_triangle
+Binary alloys (grounded tier),195,195,100.0,21.6,11.821,11.821
+Molecular solvents,8,8,100.0,31.75,6.875,6.875
+Aqueous multiphase,122,122,100.0,24.08,8.303,8.303
+Polymer blends (corpus),10,0,0.0,0.0,0.0,
+Ionic liquids,2,1,50.0,1.0,0.0,0.0

@@ -1,0 +1,6 @@
+relation,incompatible_edges,triangles,edges_to_delete_for_bipartite,edge_bipartiteness_index,basis
+Binary alloys (grounded tier),241,195,17,0.0705,upper bound
+Molecular solvents,59,8,5,0.0847,upper bound
+Aqueous multiphase,106,122,28,0.2642,upper bound
+Polymer blends (corpus),83,10,6,0.0723,upper bound
+Ionic liquids,1191,2,2,0.0017,exact

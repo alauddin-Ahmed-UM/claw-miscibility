@@ -1,0 +1,6 @@
+relation,edges_I,triangles,triangle_packing,search_packing,packing,lower_index,upper_index,status,packing_source
+Binary alloys (grounded tier),241,195,17,17,17,0.0705,0.0705,exact(lb=ub),search
+Molecular solvents,59,8,3,5,5,0.0847,0.0847,exact(lb=ub),search
+Aqueous multiphase,106,122,23,26,28,0.2642,0.2642,exact(lb=ub),recorded
+Polymer blends (corpus),83,10,5,6,6,0.0723,0.0723,exact(lb=ub),search
+Ionic liquids,1191,2,1,2,2,0.0017,0.0017,exact(lb=ub),search

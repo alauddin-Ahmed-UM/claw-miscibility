@@ -1,0 +1,19 @@
+pair,source_value,checked_on,checked_by
+Au–Ag,compatible,2026-09-27,A. Ahmed
+Au–Cu,compatible,2026-09-27,A. Ahmed
+Au–V,compatible,2026-09-27,A. Ahmed
+Ag–Cu,incompatible,2026-09-27,A. Ahmed
+Ag–V,incompatible,2026-09-27,A. Ahmed
+Cu–V,incompatible,2026-09-27,A. Ahmed
+polyacrylamide–Ficoll,compatible,2026-09-27,A. Ahmed
+polyacrylamide–dextran,compatible,2026-09-27,A. Ahmed
+polyacrylamide–hydroxyethyl cellulose,compatible,2026-09-27,A. Ahmed
+Ficoll–dextran,incompatible,2026-09-27,A. Ahmed
+Ficoll–hydroxyethyl cellulose,incompatible,2026-09-27,A. Ahmed
+dextran–hydroxyethyl cellulose,incompatible,2026-09-27,A. Ahmed
+isopropanol–glycerol,compatible,2026-09-27,A. Ahmed
+isopropanol–n-hexane,compatible,2026-09-27,A. Ahmed
+isopropanol–propylene carbonate,compatible,2026-09-27,A. Ahmed
+glycerol–n-hexane,incompatible,2026-09-27,A. Ahmed
+glycerol–propylene carbonate,incompatible,2026-09-27,A. Ahmed
+n-hexane–propylene carbonate,incompatible,2026-09-27,A. Ahmed

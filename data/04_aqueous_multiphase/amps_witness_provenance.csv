@@ -1,0 +1,7 @@
+pair,role,label,label_text,note
+polyacrylamide--Ficoll,hub-leaf,0,miscible,hub polymer forms a single homogeneous aqueous phase with this leaf
+polyacrylamide--dextran,hub-leaf,0,miscible,hub polymer forms a single homogeneous aqueous phase with this leaf
+polyacrylamide--hydroxyethyl cellulose,hub-leaf,0,miscible,hub polymer forms a single homogeneous aqueous phase with this leaf
+Ficoll--dextran,leaf-leaf,2,immiscible,aqueous two-phase system (previously_reported)
+Ficoll--hydroxyethyl cellulose,leaf-leaf,2,immiscible,aqueous two-phase system (new_this_study)
+dextran--hydroxyethyl cellulose,leaf-leaf,2,immiscible,aqueous two-phase system (new_this_study)

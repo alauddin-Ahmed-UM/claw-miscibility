@@ -1,0 +1,116 @@
+domain,entity,identifier_type,identifier,inchikey,inchikey_status
+alloys,Ag,element_symbol,Ag,BQCADISMDOOEFD-UHFFFAOYSA-N,derived
+alloys,Au,element_symbol,Au,PCHJSUWPFVWCPO-UHFFFAOYSA-N,derived
+alloys,Cd,element_symbol,Cd,BDOSMKKIYDKNTQ-UHFFFAOYSA-N,derived
+alloys,Ce,element_symbol,Ce,GWXLDORMOJMVQZ-UHFFFAOYSA-N,derived
+alloys,Co,element_symbol,Co,GUTLYIVDDKVIGB-UHFFFAOYSA-N,derived
+alloys,Cr,element_symbol,Cr,VYZAMTAEIAYCRO-UHFFFAOYSA-N,derived
+alloys,Cu,element_symbol,Cu,RYGMFSIKBFXOCR-UHFFFAOYSA-N,derived
+alloys,Dy,element_symbol,Dy,KBQHZAAAGSGFKK-UHFFFAOYSA-N,derived
+alloys,Er,element_symbol,Er,UYAHIZSMUZPPFV-UHFFFAOYSA-N,derived
+alloys,Eu,element_symbol,Eu,OGPBJKLSAFTDLK-UHFFFAOYSA-N,derived
+alloys,Fe,element_symbol,Fe,XEEYBQQBJWHFJM-UHFFFAOYSA-N,derived
+alloys,Gd,element_symbol,Gd,UIWYJDYFSGRHKR-UHFFFAOYSA-N,derived
+alloys,Hf,element_symbol,Hf,VBJZVLUMGGDVMO-UHFFFAOYSA-N,derived
+alloys,Hg,element_symbol,Hg,QSHDDOUJBYECFT-UHFFFAOYSA-N,derived
+alloys,Ho,element_symbol,Ho,KJZYNXUDTRRSPN-UHFFFAOYSA-N,derived
+alloys,Ir,element_symbol,Ir,GKOZUEZYRPOHIO-UHFFFAOYSA-N,derived
+alloys,La,element_symbol,La,FZLIPJUXYLNCLC-UHFFFAOYSA-N,derived
+alloys,Lu,element_symbol,Lu,OHSVLFRHMCKCQY-UHFFFAOYSA-N,derived
+alloys,Mn,element_symbol,Mn,PWHULOQIROXLJO-UHFFFAOYSA-N,derived
+alloys,Mo,element_symbol,Mo,ZOKXTWBITQBERF-UHFFFAOYSA-N,derived
+alloys,Nb,element_symbol,Nb,GUCVJGMIXFAOAE-UHFFFAOYSA-N,derived
+alloys,Nd,element_symbol,Nd,QEFYFXOXNSNQGX-UHFFFAOYSA-N,derived
+alloys,Ni,element_symbol,Ni,PXHVJJICTQNCMI-UHFFFAOYSA-N,derived
+alloys,Os,element_symbol,Os,SYQBFIAQOQZEGI-UHFFFAOYSA-N,derived
+alloys,Pd,element_symbol,Pd,KDLHZDBZIXYQEI-UHFFFAOYSA-N,derived
+alloys,Pm,element_symbol,Pm,VQMWBBYLQSCNPO-UHFFFAOYSA-N,derived
+alloys,Pr,element_symbol,Pr,PUDIUYLPXJFUGB-UHFFFAOYSA-N,derived
+alloys,Pt,element_symbol,Pt,BASFCYQUMIYNBI-UHFFFAOYSA-N,derived
+alloys,Re,element_symbol,Re,WUAPFZMCVAUBPE-UHFFFAOYSA-N,derived
+alloys,Rh,element_symbol,Rh,MHOVAHRLVXNVSD-UHFFFAOYSA-N,derived
+alloys,Ru,element_symbol,Ru,KJTLSVCANCCWHF-UHFFFAOYSA-N,derived
+alloys,Sc,element_symbol,Sc,SIXSYDAISGFNSX-UHFFFAOYSA-N,derived
+alloys,Sm,element_symbol,Sm,KZUNJOHGWZRPMI-UHFFFAOYSA-N,derived
+alloys,Ta,element_symbol,Ta,GUVRBAGPIYLISA-UHFFFAOYSA-N,derived
+alloys,Tb,element_symbol,Tb,GZCRRIHWUXGPOV-UHFFFAOYSA-N,derived
+alloys,Tc,element_symbol,Tc,GKLVYJBZJHMRIY-UHFFFAOYSA-N,derived
+alloys,Ti,element_symbol,Ti,RTAQQCXQSZGOHL-UHFFFAOYSA-N,derived
+alloys,Tm,element_symbol,Tm,FRNOGLGSGLTDKL-UHFFFAOYSA-N,derived
+alloys,V,element_symbol,V,LEONUFNNVUYDNQ-UHFFFAOYSA-N,derived
+alloys,W,element_symbol,W,WFKWXMTUELFFGS-UHFFFAOYSA-N,derived
+alloys,Y,element_symbol,Y,VWQVUPCCIRVNHF-UHFFFAOYSA-N,derived
+alloys,Yb,element_symbol,Yb,NAWDYIZEMPQZHO-UHFFFAOYSA-N,derived
+alloys,Zn,element_symbol,Zn,HCHKCACWOHOZIP-UHFFFAOYSA-N,derived
+alloys,Zr,element_symbol,Zr,QCWXUUIWCKQGHC-UHFFFAOYSA-N,derived
+solvents,Water,CAS,7732-18-5,XLYOFNOQVPJJNP-UHFFFAOYSA-N,derived
+solvents,Glycerol,CAS,56-81-5,PEDCQBHIVMGVHV-UHFFFAOYSA-N,derived
+solvents,Methanol,CAS,67-56-1,OKKJLVBELUTLKV-UHFFFAOYSA-N,derived
+solvents,Ethanol,CAS,64-17-5,LFQSCWFLJHTTHZ-UHFFFAOYSA-N,derived
+solvents,Isopropanol,CAS,67-63-0,KFZMGEQAYNKOFK-UHFFFAOYSA-N,derived
+solvents,n-Butanol,CAS,71-36-3,LRHPLDYGYMQRHN-UHFFFAOYSA-N,derived
+solvents,Formic acid,CAS,64-18-6,BDAGIHXWWSANSR-UHFFFAOYSA-N,derived
+solvents,t-Butanol,CAS,75-65-0,DKGAVHZHDRPRBM-UHFFFAOYSA-N,derived
+solvents,Acetic acid,CAS,64-19-7,QTBSBXVTEAMEQO-UHFFFAOYSA-N,derived
+solvents,Ethyl lactate,CAS,97-64-3,LZCLXQDLBQLTDK-UHFFFAOYSA-N,derived
+solvents,DMSO,CAS,67-68-5,IAZDPXIOMUYVGZ-UHFFFAOYSA-N,derived
+solvents,DMC,CAS,616-38-6,IEJIGPNLZYLLBP-UHFFFAOYSA-N,derived
+solvents,NMP,CAS,872-50-4,SECXISVLQFMRJM-UHFFFAOYSA-N,derived
+solvents,GVL,CAS,108-29-2,GAEKPEKOJKCEMS-UHFFFAOYSA-N,derived
+solvents,Acetone,CAS,67-64-1,CSCPPACGZOOCGX-UHFFFAOYSA-N,derived
+solvents,"1,4-Dioxane",CAS,123-91-1,RYHBNJHYFVUHQT-UHFFFAOYSA-N,derived
+solvents,THF,CAS,109-99-9,WYURNTSHIVDZCO-UHFFFAOYSA-N,derived
+solvents,Cyrene,CAS,53716-82-8,SOPGCIKVKIMNLP-UHFFFAOYSA-N,derived
+solvents,Acetonitrile,CAS,75-05-8,WEVYAHXRMPXWCK-UHFFFAOYSA-N,derived
+solvents,DCM,CAS,75-09-2,YMWUJEATGCHHMB-UHFFFAOYSA-N,derived
+solvents,Diethyl succinate,CAS,123-25-1,DKMROQRQHGEIOW-UHFFFAOYSA-N,derived
+solvents,Ethyl acetate,CAS,141-78-6,XEKOWRVHYACXOJ-UHFFFAOYSA-N,derived
+solvents,Anisole,CAS,100-66-3,RDOXTESZEPMUJZ-UHFFFAOYSA-N,derived
+solvents,MEK,CAS,78-93-3,ZWEHNKRNPOVVGH-UHFFFAOYSA-N,derived
+solvents,n-Butyl acetate,CAS,123-86-4,DKPFZGUDAPQIHT-UHFFFAOYSA-N,derived
+solvents,Cyclohexanone,CAS,108-94-1,JHIVVAPYMSGYDF-UHFFFAOYSA-N,derived
+solvents,Chloroform,CAS,67-66-3,HEDRZPFGACZZDS-UHFFFAOYSA-N,derived
+solvents,Propylene carbonate,CAS,108-32-7,RUOJZAUFBMNUDX-UHFFFAOYSA-N,derived
+solvents,"2,5-Dimethylfuran",CAS,625-86-5,GSNUFIFRDBKVIE-UHFFFAOYSA-N,derived
+solvents,MIBK,CAS,108-10-1,NTIZESTWPVYFNL-UHFFFAOYSA-N,derived
+solvents,2-MeTHF,CAS,96-47-9,JWUJQDFVADABEY-UHFFFAOYSA-N,derived
+solvents,Diethyl ether,CAS,60-29-7,RTZKZFJDLAIYFH-UHFFFAOYSA-N,derived
+solvents,TMO,CAS,15045-43-9,BBLDTXFLAHKYFJ-UHFFFAOYSA-N,"derived (identity resolved; CAS and MW corrected to the structure named in the source Methods (2,2,5,5-tetramethyloxolane, C8H16O))"
+solvents,p-Cymene,CAS,99-87-6,HFPZCAJZSCWRBC-UHFFFAOYSA-N,derived
+solvents,Toluene,CAS,108-88-3,YXFVVABEGXRONW-UHFFFAOYSA-N,derived
+solvents,Hexane,CAS,110-54-3,VLKZOEOYAKHREP-UHFFFAOYSA-N,derived
+solvents,Isooctane,CAS,540-84-1,NHTMVDHEPJAVLT-UHFFFAOYSA-N,derived
+aqueous_multiphase,polyacrylamide,name,1,N/A (macromolecule),N/A (macromolecule)
+aqueous_multiphase,Ficoll,name,2,N/A (macromolecule),N/A (macromolecule)
+aqueous_multiphase,dextran,name,3,N/A (macromolecule),N/A (macromolecule)
+aqueous_multiphase,poly(acrylic acid),name,4,N/A (macromolecule),N/A (macromolecule)
+aqueous_multiphase,poly(methacrylic acid),name,5,N/A (macromolecule),N/A (macromolecule)
+aqueous_multiphase,poly(ethylene glycol),name,6,N/A (macromolecule),N/A (macromolecule)
+aqueous_multiphase,poly(2-ethyl-2-oxazoline),name,7,N/A (macromolecule),N/A (macromolecule)
+aqueous_multiphase,polyethyleneimine,name,8,N/A (macromolecule),N/A (macromolecule)
+aqueous_multiphase,poly(vinyl alcohol),name,9,N/A (macromolecule),N/A (macromolecule)
+aqueous_multiphase,hydroxyethyl cellulose,name,10,N/A (macromolecule),N/A (macromolecule)
+aqueous_multiphase,polyallylamine,name,11,N/A (macromolecule),N/A (macromolecule)
+aqueous_multiphase,CHAPS,name,12,N/A (polydisperse/complex surfactant),N/A (polydisperse/complex surfactant)
+aqueous_multiphase,Pluronic F68,name,13,N/A (polydisperse/complex surfactant),N/A (polydisperse/complex surfactant)
+aqueous_multiphase,Triton X-100,name,14,N/A (polydisperse/complex surfactant),N/A (polydisperse/complex surfactant)
+aqueous_multiphase,Tween 20,name,15,N/A (polydisperse/complex surfactant),N/A (polydisperse/complex surfactant)
+aqueous_multiphase,Brij 35,name,16,N/A (polydisperse/complex surfactant),N/A (polydisperse/complex surfactant)
+aqueous_multiphase,chondroitin sulfate A,name,17,N/A (macromolecule),N/A (macromolecule)
+aqueous_multiphase,dextran sulfate,name,18,N/A (macromolecule),N/A (macromolecule)
+aqueous_multiphase,poly(diallyldimethyl ammonium chloride),name,19,N/A (macromolecule),N/A (macromolecule)
+aqueous_multiphase,poly(styrenesulfonic acid),name,20,N/A (macromolecule),N/A (macromolecule)
+aqueous_multiphase,poly(2-acrylamido-2-methyl-1-propanesulfonic acid),name,21,N/A (macromolecule),N/A (macromolecule)
+aqueous_multiphase,1-O-octyl-beta-D-glucopyranoside,name,22,HEGSGKPQLMEBJL-RKQHYHRCSA-N,derived
+aqueous_multiphase,carboxy-polyacrylamide,name,23,N/A (macromolecule),N/A (macromolecule)
+aqueous_multiphase,(hydroxypropyl)methyl cellulose,name,24,N/A (macromolecule),N/A (macromolecule)
+aqueous_multiphase,alginic acid,name,25,N/A (macromolecule),N/A (macromolecule)
+aqueous_multiphase,sodium cholate,name,26,NRHMKIHPTBHXPF-TUJRSCDTSA-M,derived
+aqueous_multiphase,sodium dodecyl sulfate,name,27,DBMJMQXJHONAFJ-UHFFFAOYSA-M,derived
+aqueous_multiphase,methyl cellulose,name,28,N/A (macromolecule),N/A (macromolecule)
+aqueous_multiphase,diethylaminoethyl-dextran,name,29,N/A (macromolecule),N/A (macromolecule)
+aqueous_multiphase,poly(propylene glycol),name,30,N/A (macromolecule),N/A (macromolecule)
+aqueous_multiphase,polyvinylpyrrolidone,name,31,N/A (macromolecule),N/A (macromolecule)
+aqueous_multiphase,"N,N-dimethyldodecylamine N-oxide",name,32,SYELZBGXAIXKHU-UHFFFAOYSA-N,derived
+aqueous_multiphase,nonylphenol polyoxyethylene (20),name,33,N/A (polydisperse/complex surfactant),N/A (polydisperse/complex surfactant)
+aqueous_multiphase,Zonyl,name,34,N/A (polydisperse/complex surfactant),N/A (polydisperse/complex surfactant)

@@ -1,0 +1,38 @@
+solvent,CAS,MW_g_mol,Vm_mL_mol,permittivity,ln_permittivity,dD_S2_MPa05,dP_S2_MPa05,dH_S2_MPa05,Ra_from_water_S2,match_vs_S2,inchikey,identity_note
+Water,7732-18-5,18.0153,18.069,78.36,4.3613,15.5,16.0,42.3,0.0,OK,XLYOFNOQVPJJNP-UHFFFAOYSA-N,"Permittivity: measured at 298.15 K, coaxial cylinder capacitor, 99.9 mol%, 10.1016/j.jct.2016.07.002; supersedes 78.4054. A second archive record (79.68) is a copper-oxide nanofluid, not pure water, and is not used. Vm: from measured density at 298.15 K, vibrating tube, 10.1021/je0201119; supersedes 18.068."
+Glycerol,56-81-5,92.0938,73.201,45.6375,3.8207,17.4,11.3,27.2,16.3,OK,PEDCQBHIVMGVHV-UHFFFAOYSA-N,
+Methanol,67-56-1,32.0419,40.748,32.619,3.4849,14.7,12.3,22.3,20.4,OK,OKKJLVBELUTLKV-UHFFFAOYSA-N,"Permittivity: measured at 298.15 K, parallel plate capacitor, 99.99 mol%, 10.1016/j.fluid.2018.04.007; supersedes 32.5791, a CRC correlation value extrapolated beyond its stated 293 K limit. A second archive record (32.62, 99.8 mol%) agrees within 0.001; the higher-purity record is used."
+Ethanol,64-17-5,46.0684,58.674,24.852,3.2129,15.8,8.8,19.4,24.0,OK,LFQSCWFLJHTTHZ-UHFFFAOYSA-N,
+Isopropanol,67-63-0,60.095,76.86,19.2645,2.9583,15.8,6.1,16.4,27.7,OK,KFZMGEQAYNKOFK-UHFFFAOYSA-N,
+n-Butanol,71-36-3,74.1216,91.987,17.3323,2.8526,16.0,5.7,15.8,28.4,OK,LRHPLDYGYMQRHN-UHFFFAOYSA-N,"Vm: from measured density at 298.15 K, two concordant archive records (91.987 each); supersedes 92.182."
+Formic acid,64-18-6,46.0254,,51.5913,3.9434,14.6,10.0,14.0,29.0,OK,BDAGIHXWWSANSR-UHFFFAOYSA-N,"WITHHELD (Vm_mL_mol): no 298.15 K primary measurement located; the only compiled density carries no decodable temperature, so the value cannot be placed on the 298.15 K basis used throughout."
+t-Butanol,75-65-0,74.1216,94.912,12.3408,2.5129,15.2,5.1,14.7,29.7,OK,DKGAVHZHDRPRBM-UHFFFAOYSA-N,"Vm: from measured density at 298.15 K, mean of two archive records (94.900 and 94.924); supersedes 84.554."
+Acetic acid,64-19-7,60.052,57.628,6.2528,1.833,14.5,8.0,13.5,30.0,OK,QTBSBXVTEAMEQO-UHFFFAOYSA-N,
+Ethyl lactate,97-64-3,118.1311,114.905,15.711,2.7544,16.0,7.6,12.5,31.0,OK,LZCLXQDLBQLTDK-UHFFFAOYSA-N,"Permittivity: measured at 298.15 K, parallel plate capacitor, 98 mol%, 10.1016/j.tca.2013.11.010; supersedes 13.1. Vm: from measured density at 298.15 K, median of three archive records (114.863, 114.905, 114.911); supersedes 114.58."
+DMSO,67-68-5,78.1334,71.333,46.8257,3.8464,18.4,16.4,10.2,32.6,OK,IAZDPXIOMUYVGZ-UHFFFAOYSA-N,"Vm: from measured density at 298.15 K, vibrating tube, 99.97 mol%, 10.1016/j.jct.2018.10.030; supersedes 71.272."
+DMC,616-38-6,90.0779,84.719,3.087,1.1272,15.5,8.6,9.7,33.4,OK,IEJIGPNLZYLLBP-UHFFFAOYSA-N,"Vm: from measured density at 298.15 K, vibrating tube, 99.9 mol%, 10.1016/j.fluid.2018.09.023; supersedes 84.709. A pycnometric archive record (84.185) carries an expanded uncertainty of 100 kg/m3, about 9% of the density, and is not used."
+NMP,872-50-4,99.1311,96.419,32.55,3.4828,18.0,12.3,7.2,35.6,OK,SECXISVLQFMRJM-UHFFFAOYSA-N,"Vm: from measured density at 298.15 K, mean of two archive records (96.408 and 96.430); supersedes 100.584."
+GVL,108-29-2,100.1158,95.417,36.19,3.5888,16.8,16.5,6.7,35.7,NO_PKG,GAEKPEKOJKCEMS-UHFFFAOYSA-N,"Permittivity: evaluated at 298.15 K from the source's correlation of its own measurements over 263-313 K, eps = 4.095 + 9570 K/T (Świergiel and Jadżyn, Int. J. Thermophys. 2012, 33, 783, 10.1007/s10765-012-1189-x, Equation 13); supersedes 36.0. Vm: from measured density at 298.15 K, median of three archive records (95.417, 95.417, 95.430); supersedes 89.738."
+Acetone,67-64-1,58.0791,74.008,20.4933,3.0201,15.5,10.4,7.0,35.7,OK,CSCPPACGZOOCGX-UHFFFAOYSA-N,
+"1,4-Dioxane",123-91-1,88.1051,85.656,2.2099,0.7929,17.1,6.8,7.8,35.8,CONFLICT,RYHBNJHYFVUHQT-UHFFFAOYSA-N,
+THF,109-99-9,72.1057,81.747,7.424,2.0047,16.8,5.7,8.0,35.9,OK,WYURNTSHIVDZCO-UHFFFAOYSA-N,"Vm: from measured density at 298.15 K, median of three archive records (81.476, 81.747, 81.747); supersedes 81.933."
+Cyrene,53716-82-8,128.1259,,,,18.9,12.4,7.1,36.0,NO_PKG,SOPGCIKVKIMNLP-UHFFFAOYSA-N,"permittivity and Vm withheld: no source of any tier located, and zero records in the NIST/TRC ThermoML archive by InChIKey. Hansen parameters and Ra for this row are verified against the primary source and are retained; the solvent remains in the miscibility graph and in all descriptor models that do not require the withheld fields."
+Acetonitrile,75-05-8,41.0519,52.853,35.6881,3.5748,15.3,18.0,6.1,36.3,OK,WEVYAHXRMPXWCK-UHFFFAOYSA-N,
+DCM,75-09-2,84.9326,64.425,8.8192,2.1769,17.0,7.3,7.1,36.4,OK,YMWUJEATGCHHMB-UHFFFAOYSA-N,
+Diethyl succinate,123-25-1,174.1944,,6.0266,1.7962,16.3,5.9,7.1,36.7,CONFLICT,DKMROQRQHGEIOW-UHFFFAOYSA-N,"WITHHELD (Vm_mL_mol): no 298.15 K primary measurement located; the deposited value implies +1.7e-2 /K volumetric expansion from the compiled 293 K density, which no liquid exhibits."
+Ethyl acetate,141-78-6,88.1051,98.583,5.9867,1.7895,15.8,5.3,7.2,36.7,OK,XEKOWRVHYACXOJ-UHFFFAOYSA-N,
+Anisole,100-66-3,108.1378,109.157,4.2247,1.4409,17.8,4.4,6.9,37.5,OK,RDOXTESZEPMUJZ-UHFFFAOYSA-N,
+MEK,78-93-3,72.1057,90.184,18.2457,2.9039,16.0,9.0,5.1,37.9,OK,ZWEHNKRNPOVVGH-UHFFFAOYSA-N,
+n-Butyl acetate,123-86-4,116.1583,132.597,4.9941,1.6083,15.8,3.7,6.3,38.0,OK,DKPFZGUDAPQIHT-UHFFFAOYSA-N,
+Cyclohexanone,108-94-1,98.143,104.099,15.6186,2.7485,17.8,8.4,5.1,38.2,OK,JHIVVAPYMSGYDF-UHFFFAOYSA-N,
+Chloroform,67-66-3,119.3776,80.497,4.7113,1.55,17.8,3.1,5.7,39.1,OK,HEDRZPFGACZZDS-UHFFFAOYSA-N,
+Propylene carbonate,108-32-7,102.0886,85.104,64.9061,4.1729,20.0,18.0,4.1,39.3,OK,RUOJZAUFBMNUDX-UHFFFAOYSA-N,"Vm: from measured density at 298.15 K, vibrating tube, 99.88 mol%, 10.1021/acs.jced.6b00021; supersedes 81.758."
+"2,5-Dimethylfuran",625-86-5,96.1271,107.321,2.462,0.9010,17.1,4.5,4.7,39.4,NO_PKG,GSNUFIFRDBKVIE-UHFFFAOYSA-N,"Permittivity: measured at 298.15 K, parallel plate capacitor, 99 mol%, 10.1016/j.tca.2015.08.013; supersedes 2.1. Vm: from measured density at 298.15 K, median of three archive records (107.220, 107.321, 107.329); supersedes 105.7."
+MIBK,108-10-1,100.1589,125.773,12.8871,2.5562,15.3,6.1,4.1,39.5,OK,NTIZESTWPVYFNL-UHFFFAOYSA-N,
+2-MeTHF,96-47-9,86.1323,,6.97,1.9416,16.9,5.0,4.3,39.7,OK,JWUJQDFVADABEY-UHFFFAOYSA-N,"WITHHELD (Vm_mL_mol): no 298.15 K primary measurement located; the deposited value implies -1.3e-2 /K expansion, i.e. contraction on heating."
+Diethyl ether,60-29-7,74.1216,104.709,4.24,1.4446,14.5,2.9,4.6,40.0,OK,RTZKZFJDLAIYFH-UHFFFAOYSA-N,
+TMO,15045-43-9,128.212,,,,15.6,2.3,2.4,42.2,NO_PKG,BBLDTXFLAHKYFJ-UHFFFAOYSA-N,"CAS and MW corrected to the structure named in the source Methods (2,2,5,5-tetramethyloxolane, C8H16O). Permittivity and Vm withheld: no source of any tier located, and zero records in the NIST/TRC ThermoML archive by InChIKey. Hansen parameters and Ra for this row are verified against the primary source and are retained; the solvent remains in the miscibility graph and in all descriptor models that do not require the withheld fields."
+p-Cymene,99-87-6,134.2182,157.350,2.23,0.8020,17.4,2.3,2.4,42.4,NO_PKG,HFPZCAJZSCWRBC-UHFFFAOYSA-N,"Permittivity: 2.23 at 25 C from Lange's Handbook of Chemistry, 15th ed. (1999), Table 5.17, p. 5.110, a compiled value with no primary reference given; supersedes 2.2307. Vm: from measured density at 298.15 K, median of three archive records (157.262, 157.350, 157.361); supersedes 163.315."
+Toluene,108-88-3,92.1384,106.847,2.3741,0.8646,18.0,1.4,2.0,43.2,OK,YXFVVABEGXRONW-UHFFFAOYSA-N,
+Hexane,110-54-3,86.1754,131.573,1.8819,0.6323,14.9,0.0,0.0,45.2,OK,VLKZOEOYAKHREP-UHFFFAOYSA-N,
+Isooctane,540-84-1,114.2285,166.022,1.9358,0.6605,14.1,0.0,0.0,45.3,OK,NHTMVDHEPJAVLT-UHFFFAOYSA-N,

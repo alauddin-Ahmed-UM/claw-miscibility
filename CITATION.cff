@@ -1,0 +1,103 @@
+cff-version: 1.2.0
+message: "If you use this software or its data, please cite the submitted manuscript (A. Ahmed, 'A Graph-Theoretic Test Rules Out Fixed-Threshold Single-Scalar Miscibility Descriptors'), this software, and the primary source of each relation you use."
+type: software
+title: "claw-miscibility: code and data for 'A Graph-Theoretic Test Rules Out Fixed-Threshold Single-Scalar Miscibility Descriptors'"
+version: 2.0.0
+date-released: 2026-12-14
+doi: 10.5281/zenodo.25176609
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25176609
+    description: "This version (2.0.0)"
+  - type: doi
+    value: 10.5281/zenodo.25173998
+    description: "Dataset: the compatibility relations in data/, CC BY 4.0"
+authors:
+  - family-names: Ahmed
+    given-names: Alauddin
+    email: alauddin@umich.edu
+    affiliation: "Department of Mechanical Engineering, University of Michigan"
+    orcid: "https://orcid.org/0000-0003-4238-1561"
+repository-code: "https://github.com/alauddin-Ahmed-UM/claw-miscibility"
+license: MIT
+keywords:
+  - miscibility
+  - compatibility
+  - graph theory
+  - unit interval graph
+  - induced claw
+  - solubility parameter
+  - materials informatics
+  - reproducibility
+abstract: >-
+  Screens recorded compatibility relations (binary alloys, molecular solvents, aqueous multiphase
+  systems, polymer blends, ionic liquids) for certified claws K1,3: a component compatible with three
+  mutually incompatible components, all six pairs classified. A certified claw proves that no rule of
+  the form |f(A) - f(B)| <= tau, with one value f per component and one global threshold tau,
+  reproduces the relation. verify.sh re-derives the article's reported values from the data and
+  checks each against the reported number.
+references:
+  - type: article
+    authors:
+      - family-names: Zhang
+        given-names: R. F.
+      - family-names: Kong
+        given-names: X. F.
+      - family-names: Wang
+        given-names: H. T.
+      - family-names: Zhang
+        given-names: S. H.
+      - family-names: Legut
+        given-names: D.
+      - family-names: Sheng
+        given-names: S. H.
+      - family-names: Srinivasan
+        given-names: S.
+      - family-names: Rajan
+        given-names: K.
+      - family-names: Germann
+        given-names: T. C.
+    title: "An informatics guided classification of miscible and immiscible binary alloy systems"
+    journal: "Scientific Reports"
+    volume: 7
+    start: 9577
+    year: 2017
+    doi: 10.1038/s41598-017-09704-1
+  - type: article
+    authors:
+      - family-names: Clavilier
+        given-names: O.
+      - family-names: Foy
+        given-names: D.
+      - family-names: Byrne
+        given-names: F.
+    title: "The solvent miscibility table updated: miscibility and potential applications of green solvents"
+    journal: "Green Chemistry"
+    volume: 27
+    start: 12151
+    end: 12159
+    year: 2025
+    doi: 10.1039/D5GC02901E
+  - type: article
+    authors:
+      - family-names: Mace
+        given-names: C. R.
+      - family-names: Akbulut
+        given-names: O.
+      - family-names: Kumar
+        given-names: A. A.
+      - family-names: Shapiro
+        given-names: N. D.
+      - family-names: Derda
+        given-names: R.
+      - family-names: Patton
+        given-names: M. R.
+      - family-names: Whitesides
+        given-names: G. M.
+    title: "Aqueous multiphase systems of polymers and surfactants provide self-assembling step-gradients in density"
+    journal: "Journal of the American Chemical Society"
+    volume: 134
+    start: 9094
+    end: 9097
+    year: 2012
+    doi: 10.1021/ja303183z
